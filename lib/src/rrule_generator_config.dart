@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:rrule_generator/rrule_generator.dart';
 
 /// @deprecated Use RRuleTextDelegateRegistry instead. This class will be removed in future versions.

@@ -1,3 +1,6 @@
+# 0.11.0
+- Migrate to material_ui package
+
 # 0.10.1+2
 - Fix: Detect the size of the "ends after x instances" TextField dynamically
 
